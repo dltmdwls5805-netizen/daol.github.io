@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>다올웍스 | 공기순환기 필터 공급·유지보수 / 청소 서비스</title>
+  <meta name="description" content="학교·관공서·사업장 공기순환기 필터 공급 및 유지보수. 정기점검·필터교체·세척·성능관리까지 체계적으로 제공합니다. 청소/환경 관리 서비스도 함께 지원합니다." />
+  <meta name="robots" content="index,follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="다올웍스 | 공기순환기 필터·유지보수 / 청소" />
+  <meta property="og:description" content="필터 공급부터 유지관리까지. 학교·관공서·사업장 맞춤 관리." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E%F0%9F%8C%AC%EF%B8%8F%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- JSON-LD (Organization) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "다올웍스",
+    "url": "",
+    "description": "공기순환기 필터 공급·유지보수 및 청소/환경 관리 서비스",
+    "areaServed": "KR",
+    "contactPoint": [{
+      "@type": "ContactPoint",
+      "contactType": "customer support",
+      "telephone": "+82-10-0000-0000"
+    }]
+  }
+  </script>
+</head>
+
+<body>
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__left">
+        <span class="dot"></span>
+        <span>학교·관공서·사업장 공기질 관리 파트너</span>
+      </div>
+      <div class="topbar__right">
+        <a class="toplink" href="#contact">견적문의</a>
+        <span class="sep">|</span>
+        <a class="toplink" href="tel:01000000000">010-0000-0000</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="#">
+        <div class="brand__mark">DAOL</div>
+        <div class="brand__text">
+          <strong>다올웍스</strong>
+          <span>Air & Clean Solutions</span>
+        </div>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#services">서비스</a>
+        <a href="#process">관리 프로세스</a>
+        <a href="#cases">적용 분야</a>
+        <a href="#faq">자주 묻는 질문</a>
+        <a class="btn btn--small" href="#contact">빠른 문의</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="badge">공기순환기 필터 공급 · 유지보수 · 청소</p>
+          <h1>
+            비용은 합리적으로,<br />
+            관리는 더 확실하게.
+          </h1>
+          <p class="lead">
+            다올웍스는 학교·관공서·사업장 환경에 맞춘
+            <strong>필터 공급</strong>과 <strong>정기 유지관리</strong>를 표준화된 절차로 제공합니다.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn" href="#contact">견적/상담 요청</a>
+            <a class="btn btn--ghost" href="#services">서비스 보기</a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="stat">
+              <strong>정기점검</strong>
+              <span>분기/반기 등 맞춤</span>
+            </div>
+            <div class="stat">
+              <strong>필터관리</strong>
+              <span>교체·세척·이력관리</span>
+            </div>
+            <div class="stat">
+              <strong>현장지원</strong>
+              <span>학교·관공서 중심</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__card">
+          <div class="card">
+            <h3>빠른 문의</h3>
+            <p class="muted">필요 항목만 적어주시면, 확인 후 연락드립니다.</p>
+
+            <form id="quickForm">
+              <div class="field">
+                <label>기관/사업장명</label>
+                <input name="org" placeholder="예) ○○초등학교 / ○○구청" required />
+              </div>
+              <div class="field">
+                <label>요청 내용</label>
+                <select name="type" required>
+                  <option value="" disabled selected>선택</option>
+                  <option>공기순환기 필터 공급</option>
+                  <option>유지보수(정기점검/교체/세척)</option>
+                  <option>청소(시설/공용부 등)</option>
+                  <option>기타</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>연락처</label>
+                <input name="phone" placeholder="010-0000-0000" required />
+              </div>
+              <button class="btn btn--block" type="submit">문의 보내기</button>
+              <p class="tiny muted">제출 시 기본 정보만 수집합니다. (상세는 하단 개인정보 안내)</p>
+            </form>
+
+            <div class="contactRow">
+              <a class="chip" href="tel:01000000000">📞 전화</a>
+              <a class="chip" href="mailto:contact@daolworks.co.kr?subject=홈페이지%20문의">✉️ 이메일</a>
+              <a class="chip" href="#contact">📝 상세문의</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__bg" aria-hidden="true"></div>
+    </section>
+
+    <!-- Trust -->
+    <section class="trust">
+      <div class="container trust__inner">
+        <p class="muted">
+          ✔︎ 학교·관공서 중심 운영 환경을 고려한 표준 점검 절차 · 관리 이력 정리 · 현장 대응
+        </p>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>제공 서비스</h2>
+          <p class="muted">필터부터 유지관리, 환경 청소까지 한 번에 운영 부담을 줄입니다.</p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="feature">
+            <h3>공기순환기 필터 공급</h3>
+            <p>
+              장비/규격 확인 후 필터를 안정적으로 공급합니다.
+              필요한 경우 규격표/리스트 정리도 지원합니다.
+            </p>
+            <ul>
+              <li>규격/수량 확인 및 제안</li>
+              <li>납품 일정 조율</li>
+              <li>품목/이력 정리</li>
+            </ul>
+          </article>
+
+          <article class="feature">
+            <h3>유지보수(정기관리)</h3>
+            <p>
+              정기점검·교체·세척을 프로세스로 운영해 누락을 줄입니다.
+            </p>
+            <ul>
+              <li>분기/반기 정기 점검</li>
+              <li>필터 교체 및 내부 오염 점검</li>
+              <li>팬/운전 상태 확인</li>
+            </ul>
+          </article>
+
+          <article class="feature">
+            <h3>청소/환경 관리</h3>
+            <p>
+              공용부·시설 내 청소 및 환경 관리 업무를 필요 범위에 맞춰 제공합니다.
+            </p>
+            <ul>
+              <li>정기 청소/수시 청소</li>
+              <li>현장 범위 협의 후 진행</li>
+              <li>업무 체크리스트 기반 운영</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="note">
+          <strong>포인트</strong>
+          <span class="muted">기관별 요구사항(점검 주기/보고 방식/납품 일정)에 맞춰 운영 형태를 조정합니다.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="section section--soft">
+      <div class="container">
+        <div class="section__head">
+          <h2>관리 프로세스</h2>
+          <p class="muted">현장 운영에서 중요한 건 “누락 없는 반복”입니다.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="step">
+            <div class="step__num">1</div>
+            <div class="step__body">
+              <h3>현황 파악</h3>
+              <p>장비 수량/모델/필터 규격/현재 관리 방식 확인</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step__num">2</div>
+            <div class="step__body">
+              <h3>공급·관리 계획 수립</h3>
+              <p>정기점검 주기, 교체 기준, 방문 일정 및 보고 방식 합의</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step__num">3</div>
+            <div class="step__body">
+              <h3>정기 점검/교체/세척</h3>
+              <p>필터 상태 확인 → 교체/세척 → 운전 상태 점검</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step__num">4</div>
+            <div class="step__body">
+              <h3>관리 이력 정리</h3>
+              <p>작업 결과/교체 이력/다음 일정 정리(기관 요구 형식 반영)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cases -->
+    <section id="cases" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>적용 분야</h2>
+          <p class="muted">밀집 공간·장시간 체류 환경에 맞춘 관리가 필요합니다.</p>
+        </div>
+
+        <div class="grid grid--4">
+          <div class="pillCard">학교(교실·특별실)</div>
+          <div class="pillCard">관공서(민원실·사무실)</div>
+          <div class="pillCard">복지/문화시설</div>
+          <div class="pillCard">일반 사업장</div>
+        </div>
+
+        <div class="split">
+          <div class="split__box">
+            <h3>이럴 때 문의하세요</h3>
+            <ul class="check">
+              <li>필터 규격/수량이 정리되지 않음</li>
+              <li>점검이 누락되어 장비 상태가 불안정함</li>
+              <li>교체/세척 기준이 기관마다 달라 운영이 복잡함</li>
+              <li>보고/증빙 자료를 체계적으로 남기고 싶음</li>
+            </ul>
+          </div>
+          <div class="split__box">
+            <h3>기본적으로 준비하면 좋은 정보</h3>
+            <ul class="check">
+              <li>설치 위치/대수(대략도 OK)</li>
+              <li>장비 모델명(가능하면 사진)</li>
+              <li>현재 교체 주기/최근 교체 시점</li>
+              <li>희망 방문 일정(예: 방학/주말 선호)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section section--soft">
+      <div class="container">
+        <div class="section__head">
+          <h2>자주 묻는 질문</h2>
+          <p class="muted">현장에서 가장 많이 나오는 질문만 간단히 정리했습니다.</p>
+        </div>
+
+        <div class="faq">
+          <details>
+            <summary>필터 규격을 몰라도 문의 가능한가요?</summary>
+            <p>가능합니다. 장비 모델명/사진/설치 수량 등으로 확인 후 안내드립니다.</p>
+          </details>
+          <details>
+            <summary>정기점검은 어느 주기가 적당한가요?</summary>
+            <p>이용 환경(학생/민원 응대/가동 시간)에 따라 달라집니다. 분기·반기 등 운영 방식에 맞춰 제안드립니다.</p>
+          </details>
+          <details>
+            <summary>작업 결과 보고서/증빙도 받을 수 있나요?</summary>
+            <p>기관 요구 형식에 맞춰 점검 내역과 교체 이력 정리를 지원합니다.</p>
+          </details>
+          <details>
+            <summary>청소 서비스만 따로도 가능한가요?</summary>
+            <p>가능합니다. 범위(공용부/실내/시설)와 주기를 협의 후 진행합니다.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>문의/견적</h2>
+          <p class="muted">아래 폼으로 남기시면 확인 후 연락드립니다. (연락처 필수)</p>
+        </div>
+
+        <div class="contactGrid">
+          <div class="card">
+            <h3>상세 문의</h3>
+            <form id="contactForm">
+              <div class="grid grid--2">
+                <div class="field">
+                  <label>기관/사업장명</label>
+                  <input name="org" required />
+                </div>
+                <div class="field">
+                  <label>담당자명</label>
+                  <input name="name" />
+                </div>
+              </div>
+
+              <div class="grid grid--2">
+                <div class="field">
+                  <label>연락처</label>
+                  <input name="phone" placeholder="010-0000-0000" required />
+                </div>
+                <div class="field">
+                  <label>이메일</label>
+                  <input name="email" placeholder="example@domain.com" />
+                </div>
+              </div>
+
+              <div class="field">
+                <label>요청 서비스</label>
+                <div class="chips">
+                  <label class="chipInput"><input type="checkbox" name="svc" value="필터공급"> 필터 공급</label>
+                  <label class="chipInput"><input type="checkbox" name="svc" value="유지보수"> 유지보수</label>
+                  <label class="chipInput"><input type="checkbox" name="svc" value="청소"> 청소</label>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>내용</label>
+                <textarea name="message" rows="5" placeholder="예) 장비 대수, 설치 공간, 희망 점검 주기, 방문 가능 일정 등을 적어주세요." required></textarea>
+              </div>
+
+              <button class="btn btn--block" type="submit">메일로 문의 전송</button>
+              <p class="tiny muted">
+                * 본 사이트는 폼 내용을 <strong>사용자 메일 앱</strong>으로 전달합니다(서버 저장 없음).
+              </p>
+            </form>
+          </div>
+
+          <div class="card">
+            <h3>연락처</h3>
+            <div class="infoList">
+              <div class="infoRow"><span>전화</span><a href="tel:01000000000">010-0000-0000</a></div>
+              <div class="infoRow"><span>이메일</span><a href="mailto:contact@daolworks.co.kr">contact@daolworks.co.kr</a></div>
+              <div class="infoRow"><span>운영</span><span>평일 09:00 ~ 18:00</span></div>
+              <div class="infoRow"><span>지역</span><span>전국(일정 협의)</span></div>
+            </div>
+
+            <div class="divider"></div>
+
+            <h4>개인정보 안내(요약)</h4>
+            <p class="muted tiny">
+              문의 응대를 위해 최소한의 정보(기관명, 연락처, 문의 내용)를 수집하며,
+              목적 달성 후 지체 없이 파기합니다. (서버 저장 없음)
+            </p>
+
+            <div class="ctaBox">
+              <h4>지금 빠르게 상담 받기</h4>
+              <p class="muted">전화/메일 중 편한 방식으로 연락 주세요.</p>
+              <div class="ctaBtns">
+                <a class="btn btn--ghost" href="tel:01000000000">전화하기</a>
+                <a class="btn" href="mailto:contact@daolworks.co.kr?subject=다올웍스%20홈페이지%20문의">메일쓰기</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <strong>다올웍스</strong>
+        <p class="muted tiny">
+          공기순환기 필터 공급·유지보수 / 청소·환경 관리<br />
+          © <span id="year"></span> DAOLWORKS. All rights reserved.
+        </p>
+      </div>
+
+      <div class="footer__links">
+        <a href="#services">서비스</a>
+        <a href="#process">프로세스</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">문의</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
